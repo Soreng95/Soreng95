@@ -10,9 +10,9 @@ I am always open to new opportunities.
 
 | Area | Tools |
 | --- | --- |
-| Languages | TypeScript, JavaScript, HTML, CSS, Rust, Bitcoin Script |
+| Languages | TypeScript, JavaScript, HTML, CSS, Rust, Python, PHP, Bitcoin Script |
 | Front end | React Native, Next.js, Tailwind CSS |
-| Back end | Node.js, NestJS |
+| Back end | Node.js, NestJS, GraphQL |
 | Databases | PostgreSQL, MySQL |
 | Blockchain | Web3, Bitcoin Script |
 | Cloud and tools | Google Cloud Platform, Docker, Linux, Git and GitHub |

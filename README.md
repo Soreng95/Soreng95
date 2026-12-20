@@ -6,6 +6,8 @@ Vocational College.
 
 I am always open to new opportunities.
 
+Portfolio: https://soreng95.github.io/portfolio1/
+
 ## Tech stack
 
 | Area | Tools |
